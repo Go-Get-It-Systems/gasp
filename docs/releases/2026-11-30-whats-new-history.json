@@ -1,0 +1,84 @@
+{
+  "purpose": "Restore missing September and October development milestones in the in-app What’s New history.",
+  "baseMain": "b439e4572fc7e4e1271afcfee588a1eb0ac2a63f",
+  "dateMeaning": "Historical development milestones from source commits, not claims of TestFlight distribution on those dates. September describes the initial Studio foundation; October records subsequent API integration.",
+  "delivery": "Requires review, merge, verified main build and authorized distribution.",
+  "entries": [
+    {
+      "id": "october-fullscreen-reaction-preview",
+      "appCommits": [
+        "71b095f",
+        "3229115",
+        "5004572",
+        "7cd9d6d"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-reaction-status",
+      "appCommits": [
+        "15e9fa2",
+        "fdd2d4e",
+        "374a921"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-recording-feedback",
+      "appCommits": [
+        "e2f7a14",
+        "081e2f0",
+        "591303e",
+        "c05f18b",
+        "9d99371"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-send-and-view",
+      "appCommits": [
+        "00b667f",
+        "3180ba3",
+        "2b2988b",
+        "5c47f67",
+        "c7f6ba3"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-business-campaign-flow",
+      "appCommits": [
+        "2d77ba6",
+        "bf6a2e7",
+        "e86809d"
+      ],
+      "backendCommits": [
+        "067ad34",
+        "5f1671e"
+      ]
+    },
+    {
+      "id": "october-media-safeguards",
+      "appCommits": [],
+      "backendCommits": [
+        "0918428",
+        "174d0f9",
+        "df42ba4"
+      ]
+    },
+    {
+      "id": "september-business-studio-foundation",
+      "appCommits": [
+        "12962ae"
+      ],
+      "backendCommits": []
+    }
+  ],
+  "scope": "Seven bilingual notes. Existing IDs, read state, November notes and layout preserved. Documentation, merge-only commits, telemetry internals and CI changes are not individual announcements.",
+  "validation": {
+    "focusedTests": "11 passed across 3 suites",
+    "typecheck": "passed",
+    "lint": "changed catalog passed",
+    "catalog": "33 unique bilingual entries; October 6 / September 1; all 26 previous entries unchanged; grouping checked in both locales"
+  }
+}

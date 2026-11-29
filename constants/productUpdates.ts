@@ -241,6 +241,175 @@ const catalog = [
     }
   },
   {
+    "id": "october-fullscreen-reaction-preview",
+    "status": "improved",
+    "publishedAt": "2026-10-23T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Reações com mais espaço na tela",
+        "summary": "A prévia passou a mostrar o gasp em cima e sua reação embaixo, em duas metades verticais.",
+        "highlights": [
+          "O visualizador ocupa a tela inteira no iPhone.",
+          "Os controles da prévia ficaram mais discretos e organizados."
+        ]
+      },
+      "en": {
+        "title": "More room for reactions",
+        "summary": "The preview now places the gasp above your reaction in two vertical halves.",
+        "highlights": [
+          "The viewer fills the iPhone screen.",
+          "Preview controls are simpler and more clearly arranged."
+        ]
+      }
+    }
+  },
+  {
+    "id": "october-reaction-status",
+    "status": "improved",
+    "publishedAt": "2026-10-12T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "O estado do gasp acompanha sua reação",
+        "summary": "Reagir pelo Chat também atualiza o gasp como respondido.",
+        "highlights": [
+          "O app avisa quando o gasp já foi respondido em outro aparelho.",
+          "Gasps de visualização única saem da lista pendente após serem revelados."
+        ]
+      },
+      "en": {
+        "title": "Gasp status follows your reaction",
+        "summary": "Reacting from Chat also marks the gasp as answered.",
+        "highlights": [
+          "The app tells you when a gasp was answered on another device.",
+          "View-once gasps leave the pending list after being revealed."
+        ]
+      }
+    }
+  },
+  {
+    "id": "october-recording-feedback",
+    "status": "improved",
+    "publishedAt": "2026-10-11T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Mais clareza ao abrir e gravar",
+        "summary": "A contagem regressiva e o indicador de gravação ajudam a acompanhar cada etapa da reação.",
+        "highlights": [
+          "A contagem aparece junto ao dedo antes da revelação.",
+          "O REC aparece apenas quando a câmera está gravando.",
+          "A captura tenta novamente quando a câmera ainda não está pronta."
+        ]
+      },
+      "en": {
+        "title": "Clearer viewing and recording feedback",
+        "summary": "The countdown and recording indicator help you follow each step of a reaction.",
+        "highlights": [
+          "The countdown appears by your finger before the reveal.",
+          "REC appears only while the camera is recording.",
+          "Capture retries when the camera is not ready yet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "october-send-and-view",
+    "status": "improved",
+    "publishedAt": "2026-10-09T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Envio e reprodução mais claros",
+        "summary": "O envio confirma a entrega sem ficar preso em 90%, e vídeos podem tocar durante a gravação da reação.",
+        "highlights": [
+          "Notificações abrem o gasp correspondente ou informam quando ele não está mais disponível.",
+          "A opção de permitir replays ficou mais clara.",
+          "Gasps no Chat acompanham o estado recebido do servidor."
+        ]
+      },
+      "en": {
+        "title": "Clearer sending and playback",
+        "summary": "Sending confirms delivery without getting stuck at 90%, and videos can play while a reaction is recorded.",
+        "highlights": [
+          "Notifications open the matching gasp or explain when it is no longer available.",
+          "The option to allow replays is clearer.",
+          "Gasps in Chat follow the status received from the server."
+        ]
+      }
+    }
+  },
+  {
+    "id": "october-business-campaign-flow",
+    "status": "improved",
+    "publishedAt": "2026-10-09T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Campanhas e consentimento conectados",
+        "summary": "O fluxo do Business passou a conectar publicação, recebimento e reações às campanhas.",
+        "highlights": [
+          "A caixa de campanhas acompanha atualizações e expiração.",
+          "Destacar uma reação depende da autorização de quem a enviou.",
+          "O histórico permite encontrar suas reações e retirar a autorização, inclusive em outro aparelho."
+        ]
+      },
+      "en": {
+        "title": "Connected campaigns and consent",
+        "summary": "The Business flow connects publishing, campaign delivery and reactions.",
+        "highlights": [
+          "The campaign inbox follows updates and expiry.",
+          "Featuring a reaction requires permission from its sender.",
+          "Your history lets you find your reactions and withdraw permission, including on another device."
+        ]
+      }
+    }
+  },
+  {
+    "id": "october-media-safeguards",
+    "status": "improved",
+    "publishedAt": "2026-10-09T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Mais cuidado com suas mídias",
+        "summary": "A montagem de reações ganhou verificações de acesso e a limpeza de mídias expiradas foi corrigida.",
+        "highlights": [
+          "A montagem verifica se a reação é sua e se o gasp foi recebido por você.",
+          "Arquivos de mídia precisam vir do armazenamento do GASP.",
+          "A limpeza também inclui vídeos de reação montados que expiraram."
+        ]
+      },
+      "en": {
+        "title": "More safeguards for your media",
+        "summary": "Reaction composition gained access checks, and expired-media cleanup was corrected.",
+        "highlights": [
+          "Composition checks that the reaction is yours and that you received the gasp.",
+          "Media files must come from GASP storage.",
+          "Cleanup also includes expired composite reaction videos."
+        ]
+      }
+    }
+  },
+  {
+    "id": "september-business-studio-foundation",
+    "status": "released",
+    "publishedAt": "2026-09-29T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "O início do Business Studio",
+        "summary": "A primeira versão do Studio trouxe a base para empresas organizarem campanhas e acompanharem reações.",
+        "highlights": [
+          "O trabalho começou com telas de campanhas, reações e métricas.",
+          "O fluxo foi integrado à API em outubro e refinado nas atualizações seguintes."
+        ]
+      },
+      "en": {
+        "title": "The beginning of Business Studio",
+        "summary": "The first Studio version laid the foundation for businesses to organize campaigns and follow reactions.",
+        "highlights": [
+          "The work started with campaign, reaction and metrics screens.",
+          "The flow was integrated with the API in October and refined in later updates."
+        ]
+      }
+    }
+  },
+  {
     id: 'conversation-first-chat',
     status: 'released',
     publishedAt: '2026-08-06T10:00:00.000Z',
