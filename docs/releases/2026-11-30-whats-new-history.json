@@ -87,7 +87,8 @@
     "scroll": "Keep the SectionList mounted at its original size behind the detail; hide it from pointer input and accessibility until returning.",
     "feedback": "Existing feedback behavior is preserved.",
     "validation": "13 focused tests passed, including persistence/account separation and retaining the mounted list after feedback; typecheck passed; lint has 0 errors and one existing require-import warning.",
-    "simulator": "iPhone 17 Pro, Bi, official API, development server port 8093. Confirmed count decreases from 6 to 5 after reading. User visual validation of scrolled return and restart/account-switch remains pending.",
-    "delivery": "No merge, build or distribution."
+    "simulator": "iPhone 17 Pro, Bi, official API, development server port 8093. Agent confirmed 6 to 5 unread decrease; user confirmed reading and scroll-position behavior. Persistence/account isolation covered by automated tests; manual restart/account-switch not performed in this round.",
+    "delivery": "No merge, build or distribution.",
+    "userValidation": "User confirmed unread-count behavior and returning to the same list position in the iPhone 17 Pro simulator on 30 November 2026 and authorized merge."
   }
 }
