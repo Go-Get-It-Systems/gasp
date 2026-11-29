@@ -9,6 +9,15 @@ Project decision approved on 27 November 2026. This is the shared release policy
 3. Review the final diff and verify the required checks on the exact current PR commit. Recheck after any new commit. Do not bypass failing checks or merge conflicts.
 4. Merge the reviewed, authorized change to main. Preserve recovery branches or tags when requested; do not reorganize or delete branches as an incidental release step.
 
+## User-facing release notes (What's New)
+
+- For every user-visible feature, change or fix, review `constants/productUpdates.ts` in the same pull request. Explain the resulting behavior in English and Portuguese; group related implementation commits into a single useful announcement.
+- Map each announcement to the included app/backend revisions in the release record. Do not announce prototypes, unpublished branches, CI-only changes, documentation-only commits or unvalidated experiments as available features.
+- Preserve existing update IDs and historical entries so read state stays meaningful. Give each new announcement a unique ID, accurate availability status and the release date of the behavior it describes.
+- Keep notes brief and include limitations that affect testing. Only use action routes valid for the intended audience; do not send personal accounts into owner-only Studio screens.
+- Before beta compilation, check the catalog schema, both translations, duplicate IDs, ordering and navigation targets. Record a visual check when layout changes are involved.
+- This catalog is bundled with the app. A source update alone does not change What's New in an installed beta; follow the main-based build and distribution steps below. TestFlight's What to Test is separate and should be aligned with the same released behavior.
+
 ## Device and end-to-end test alignment
 
 - Before every coordinated test, verify that all participating simulators and physical devices run the same intended app version and source revision. For development clients, also verify the loaded JavaScript bundle and development server; the installed binary alone does not identify the running code.
