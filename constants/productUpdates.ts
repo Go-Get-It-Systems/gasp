@@ -2,6 +2,31 @@ import { ProductUpdateCatalogSchema, type ProductUpdate } from '@/services/api/s
 
 const catalog = [
   {
+    "id": "product-updates-reading-progress",
+    "status": "improved",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Continue de onde parou nas novidades",
+        "summary": "O contador mostra o total de novidades não lidas e a lista mantém sua posição ao voltar de um card.",
+        "highlights": [
+          "Abrir uma novidade diminui o contador e remove o selo New daquele item.",
+          "Responder Yes ou No e voltar mantém você no mesmo trecho da lista.",
+          "Leituras e respostas ficam salvas por conta neste aparelho."
+        ]
+      },
+      "en": {
+        "title": "Pick up where you left off in updates",
+        "summary": "The badge shows the full unread total, and the list keeps its position when you return from an update.",
+        "highlights": [
+          "Opening an update reduces the count and removes its New label.",
+          "After answering Yes or No, return to the same place in the list.",
+          "Read status and feedback are saved per account on this device."
+        ]
+      }
+    }
+  },
+  {
     "id": "business-campaign-likes",
     "status": "released",
     "publishedAt": "2026-11-27T12:00:00.000Z",

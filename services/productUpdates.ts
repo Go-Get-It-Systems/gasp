@@ -42,7 +42,6 @@ export function sortProductUpdates(updates: ProductUpdate[]): ProductUpdate[] {
 export function getUnreadUpdateIds(updates: ProductUpdate[], state: ProductUpdateUserState): string[] {
   return sortProductUpdates(updates)
     .filter((update) => !state.readUpdateIds.includes(update.id))
-    .slice(0, 5)
     .map((update) => update.id);
 }
 

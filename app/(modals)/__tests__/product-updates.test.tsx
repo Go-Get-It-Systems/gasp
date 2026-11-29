@@ -1,5 +1,6 @@
 import ProductUpdatesScreen from '../product-updates';
 import type { ProductUpdate } from '@/services/api/schemas/productUpdate.schema';
+import { SectionList } from 'react-native';
 import { fireEvent, render } from '@testing-library/react-native';
 
 const mockReactNative = require('react-native');
@@ -46,8 +47,9 @@ jest.mock('@/components/ui/IconButton', () => ({
   ),
 }));
 jest.mock('@/components/product-updates/ProductUpdateDetail', () => ({
-  ProductUpdateDetail: ({ onAction, onFeedback }: { onAction: () => void; onFeedback: (helpful: boolean) => void }) => (
+  ProductUpdateDetail: ({ onAction, onFeedback, onBack }: { onBack: () => void; onAction: () => void; onFeedback: (helpful: boolean) => void }) => (
     <>
+      <mockReactNative.Pressable accessibilityRole="button" accessibilityLabel="Back to updates" onPress={onBack} />
       <mockReactNative.Pressable accessibilityRole="button" accessibilityLabel="Open chats" onPress={onAction}><mockReactNative.Text>Open chats</mockReactNative.Text></mockReactNative.Pressable>
       <mockReactNative.Pressable accessibilityRole="button" accessibilityLabel="Yes" onPress={() => onFeedback(true)}><mockReactNative.Text>Yes</mockReactNative.Text></mockReactNative.Pressable>
     </>
@@ -100,6 +102,19 @@ describe('ProductUpdatesScreen', () => {
     expect(trackProductUpdatesEvent).toHaveBeenCalledWith({
       name: 'product_update_feedback_submitted', update_id: 'reaction-results', helpful: true,
     });
+  });
+
+  it('keeps the scrolled list mounted and inaccessible behind detail, including after feedback', () => {
+    const screen = render(<ProductUpdatesScreen />);
+    const list = screen.UNSAFE_getByType(SectionList);
+    fireEvent.scroll(list, { nativeEvent: { contentOffset: { x: 0, y: 1600 }, contentSize: { width: 400, height: 4000 }, layoutMeasurement: { width: 400, height: 800 } } });
+    fireEvent.press(screen.getByRole('button', { name: 'Open update: Reactions' }));
+    expect(screen.queryByRole('button', { name: 'Open update: Reactions' })).toBeNull();
+    expect(screen.UNSAFE_getByType(SectionList)).toBe(list);
+    fireEvent.press(screen.getByRole('button', { name: 'Yes' }));
+    fireEvent.press(screen.getByRole('button', { name: 'Back to updates' }));
+    expect(screen.UNSAFE_getByType(SectionList)).toBe(list);
+    expect(screen.getByRole('button', { name: 'Open update: Reactions' })).toBeTruthy();
   });
 
   it('shows the empty state when the catalog has no published entries', () => {

@@ -75,47 +75,55 @@ export default function ProductUpdatesScreen() {
     <Text variant="caption" style={styles.sectionTitle}>{section.title}</Text>
   ), []);
 
-  if (selectedUpdate) {
-    return (
-      <ProductUpdateDetail
-        update={selectedUpdate}
-        language={i18n.language}
-        feedback={feedbackByUpdateId[selectedUpdate.id]}
-        onBack={returnToList}
-        onAction={openSelectedAction}
-        onFeedback={submitSelectedFeedback}
-      />
-    );
-  }
-
   return (
     <View style={styles.container}>
-      <View style={styles.header}>
-        <View style={styles.headerSpacer} />
-        <View style={styles.headerCopy}>
-          <Text variant="title" weight="bold">{t('productUpdates.title')}</Text>
-          <Text variant="caption" color={colors.textSecondary}>{t('productUpdates.subtitle')}</Text>
+      <View
+        style={styles.listPane}
+        pointerEvents={selectedUpdate ? 'none' : 'auto'}
+        accessibilityElementsHidden={Boolean(selectedUpdate)}
+        importantForAccessibility={selectedUpdate ? 'no-hide-descendants' : 'auto'}
+      >
+        <View style={styles.header}>
+          <View style={styles.headerSpacer} />
+          <View style={styles.headerCopy}>
+            <Text variant="title" weight="bold">{t('productUpdates.title')}</Text>
+            <Text variant="caption" color={colors.textSecondary}>{t('productUpdates.subtitle')}</Text>
+          </View>
+          <IconButton icon={<X size={22} color={colors.textPrimary} />} onPress={closeModal} accessibilityLabel={t('productUpdates.close')} />
         </View>
-        <IconButton icon={<X size={22} color={colors.textPrimary} />} onPress={closeModal} accessibilityLabel={t('productUpdates.close')} />
+        {isReady && sections.length === 0 ? (
+          <View style={styles.empty}><Text variant="body" color={colors.textSecondary}>{t('productUpdates.empty')}</Text></View>
+        ) : (
+          <SectionList
+            sections={sections}
+            keyExtractor={(item) => item.id}
+            contentContainerStyle={styles.list}
+            renderSectionHeader={renderSectionHeader}
+            renderItem={renderItem}
+            ItemSeparatorComponent={ItemSeparator}
+          />
+        )}
       </View>
-      {isReady && sections.length === 0 ? (
-        <View style={styles.empty}><Text variant="body" color={colors.textSecondary}>{t('productUpdates.empty')}</Text></View>
-      ) : (
-        <SectionList
-          sections={sections}
-          keyExtractor={(item) => item.id}
-          contentContainerStyle={styles.list}
-          renderSectionHeader={renderSectionHeader}
-          renderItem={renderItem}
-          ItemSeparatorComponent={ItemSeparator}
-        />
-      )}
+      {selectedUpdate ? (
+        <View style={StyleSheet.absoluteFill} accessibilityViewIsModal>
+          <ProductUpdateDetail
+            key={selectedUpdate.id}
+            update={selectedUpdate}
+            language={i18n.language}
+            feedback={feedbackByUpdateId[selectedUpdate.id]}
+            onBack={returnToList}
+            onAction={openSelectedAction}
+            onFeedback={submitSelectedFeedback}
+          />
+        </View>
+      ) : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
+  listPane: { flex: 1 },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 16, paddingTop: 12, paddingBottom: 16 },
   headerSpacer: { width: 44 },
   headerCopy: { alignItems: 'center', gap: 2 },
