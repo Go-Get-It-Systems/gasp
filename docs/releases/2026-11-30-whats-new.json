@@ -1,0 +1,113 @@
+{
+  "purpose": "Backfill the in-app release notes for behavior included in the distributed beta.",
+  "appSource": "a55b5c2f00b70f80cddc00c6edaf8dade9af7c43",
+  "backendSource": "e19b3cc028f1da2dfaa273aff7e694b8b235a22a",
+  "distributedVersion": "1.1.0 (9)",
+  "catalogDelivery": "Bundled app content; requires a subsequent main-based build and separately authorized distribution.",
+  "entries": [
+    {
+      "id": "business-campaign-likes",
+      "appCommits": [
+        "f7153b8",
+        "08ba8a2"
+      ],
+      "backendCommits": [
+        "d10c19f"
+      ]
+    },
+    {
+      "id": "camera-hold-reliability",
+      "appCommits": [
+        "f01e8e6"
+      ],
+      "validationCommits": [
+        "233e0db"
+      ]
+    },
+    {
+      "id": "reaction-reveal-playback",
+      "appCommits": [
+        "764ad73"
+      ],
+      "backendCommits": [
+        "ba57530",
+        "8e80f1f"
+      ],
+      "validationCommits": [
+        "38e1a39"
+      ]
+    },
+    {
+      "id": "business-guidance-navigation",
+      "appCommits": [
+        "a9285fb",
+        "e143b64"
+      ],
+      "validationCommits": [
+        "179e1dc",
+        "96d9cf0"
+      ]
+    },
+    {
+      "id": "business-studio-workspaces",
+      "appCommits": [
+        "ff22b32",
+        "ad67ea7",
+        "349ce6e"
+      ],
+      "validationCommits": [
+        "0aae525"
+      ]
+    },
+    {
+      "id": "business-video-previews",
+      "appCommits": [
+        "9f9a85c",
+        "f7153b8"
+      ]
+    },
+    {
+      "id": "business-discovery-and-reactions",
+      "appCommits": [
+        "b60e6f2"
+      ],
+      "validationCommits": [
+        "bfacf0e",
+        "dbee3e3"
+      ]
+    },
+    {
+      "id": "private-media-and-featuring-consent",
+      "appCommits": [
+        "fdb2f5f"
+      ],
+      "validationCommits": [
+        "03be17b"
+      ]
+    },
+    {
+      "id": "foreground-live-updates",
+      "appCommits": [
+        "aa1b266"
+      ],
+      "validationCommits": [
+        "25b2a19"
+      ]
+    }
+  ],
+  "notAnnounced": [
+    "Documentation-only and CI-only commits",
+    "Unshipped local network-status experiment",
+    "Likes prototype iterations as separate shipped features",
+    "Automatic delivery of older campaigns",
+    "Removal of blur already encoded into existing media",
+    "Updates to already generated reaction videos"
+  ],
+  "validation": {
+    "focusedTests": "11 passed across 3 existing suites",
+    "typecheck": "passed",
+    "lint": "0 errors; 49 pre-existing warnings in unchanged files",
+    "catalog": "26 unique bilingual entries; 9 new November entries; one featured item; all action routes exist"
+  },
+  "deviceValidation": "No new layout or device test; only catalog copy and workflow documentation changed."
+}

@@ -2,10 +2,248 @@ import { ProductUpdateCatalogSchema, type ProductUpdate } from '@/services/api/s
 
 const catalog = [
   {
+    "id": "business-campaign-likes",
+    "status": "released",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Curta publicações das marcas",
+        "summary": "Agora você pode curtir uma publicação do Business sem gravar uma reação.",
+        "highlights": [
+          "Toque no coração para curtir e toque novamente para desfazer.",
+          "Sua curtida fica salva na sua conta.",
+          "Com a publicação aberta, a contagem é atualizada a cada cinco segundos, conforme a conexão."
+        ],
+        "actionLabel": "Explorar marcas"
+      },
+      "en": {
+        "title": "Like brand posts",
+        "summary": "You can now like a Business post without recording a video reaction.",
+        "highlights": [
+          "Tap the heart to like a post and tap again to undo.",
+          "Your likes stay saved to your account.",
+          "While a post is open, the count refreshes every five seconds, depending on your connection."
+        ],
+        "actionLabel": "Explore brands"
+      }
+    },
+    "featured": true,
+    "actionRoute": "/(tabs)/discover"
+  },
+  {
+    "id": "camera-hold-reliability",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Grave com um toque mais estável",
+        "summary": "Pequenos movimentos do dedo dentro do botão não devem mais interromper sua gravação.",
+        "highlights": [
+          "Segure o botão sem precisar pressionar com força.",
+          "Solte para encerrar; o limite de dez segundos continua valendo.",
+          "Um gesto cancelado não tira uma foto por acidente."
+        ],
+        "actionLabel": "Abrir câmera"
+      },
+      "en": {
+        "title": "More reliable press-and-hold recording",
+        "summary": "Small finger movements within the record button no longer interrupt your recording.",
+        "highlights": [
+          "Hold the button without pressing harder.",
+          "Release to stop; the ten-second limit still applies.",
+          "A cancelled gesture no longer takes an accidental photo."
+        ],
+        "actionLabel": "Open camera"
+      }
+    },
+    "actionRoute": "/(tabs)/camera"
+  },
+  {
+    "id": "reaction-reveal-playback",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Reações começam no momento certo",
+        "summary": "Novas montagens de reação começam na revelação do gasp, sem a espera preta inicial da contagem regressiva.",
+        "highlights": [
+          "Imagem e voz da reação são cortadas no mesmo ponto para preservar a sincronia.",
+          "O gasp aparece em cima e a reação embaixo nas novas montagens verticais.",
+          "Vídeos já gerados não são alterados por esta correção."
+        ]
+      },
+      "en": {
+        "title": "Reactions start at the right moment",
+        "summary": "New reaction composites start when the gasp is revealed, without the countdown’s initial black interval.",
+        "highlights": [
+          "The reaction video and voice are trimmed together to preserve sync.",
+          "New vertical composites show the gasp above the reaction.",
+          "Previously generated videos are unchanged."
+        ]
+      }
+    }
+  },
+  {
+    "id": "business-guidance-navigation",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Encontre os próximos gasps das marcas",
+        "summary": "As orientações de seguir marcas e os atalhos entre Discover e Gasps ficaram mais claros.",
+        "highlights": [
+          "“Ir para Gasps” e “Explorar marcas” agora abrem a aba correta.",
+          "Depois de seguir, as próximas campanhas da marca podem chegar à sua caixa de entrada.",
+          "Publicações anteriores continuam disponíveis para assistir, mas seguir não entrega campanhas antigas."
+        ],
+        "actionLabel": "Abrir Discover"
+      },
+      "en": {
+        "title": "Find the next gasps from your brands",
+        "summary": "Following guidance and shortcuts between Discover and Gasps are clearer.",
+        "highlights": [
+          "“Go to Gasps” and “Explore brands” now open the correct tab.",
+          "After following a brand, its next campaigns can arrive in your inbox.",
+          "Earlier posts remain available to watch; following does not deliver past campaigns."
+        ],
+        "actionLabel": "Open Discover"
+      }
+    },
+    "actionRoute": "/(tabs)/discover"
+  },
+  {
+    "id": "business-studio-workspaces",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Mais controle no Business Studio",
+        "summary": "Quem administra empresas pode alternar entre elas e acompanhar os resultados de cada campanha.",
+        "highlights": [
+          "A empresa selecionada define campanhas, reações, métricas e o destino de novas publicações.",
+          "Os contadores de aberturas e reações agora mostram os valores corretos.",
+          "Fechar a reprodução de uma reação recebida volta à lista, sem a tela preta."
+        ]
+      },
+      "en": {
+        "title": "More control in Business Studio",
+        "summary": "Business owners can switch between their brands and track each campaign’s results.",
+        "highlights": [
+          "The selected brand controls campaigns, reactions, metrics and where new posts are created.",
+          "Open and reaction counters now show the correct values.",
+          "Closing a received reaction returns to the list without a black screen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "business-video-previews",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Veja mais antes de abrir uma publicação",
+        "summary": "Publicações de vídeo do Business agora mostram uma imagem do próprio vídeo na lista.",
+        "highlights": [
+          "As capas aparecem sem reproduzir áudio na lista.",
+          "Ao abrir a publicação, o espaço da mídia acompanha a proporção do arquivo.",
+          "Faixas ou desfoque já gravados no arquivo continuam fazendo parte do vídeo."
+        ],
+        "actionLabel": "Ver publicações"
+      },
+      "en": {
+        "title": "Preview posts before opening them",
+        "summary": "Business video posts now show a still frame from the video in the list.",
+        "highlights": [
+          "Covers appear without playing audio in the list.",
+          "When you open a post, the media area follows the file’s aspect ratio.",
+          "Borders or blur already recorded into a file remain part of that video."
+        ],
+        "actionLabel": "Browse posts"
+      }
+    },
+    "actionRoute": "/(tabs)/discover"
+  },
+  {
+    "id": "business-discovery-and-reactions",
+    "status": "released",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Descubra marcas e participe das campanhas",
+        "summary": "O Discover reúne perfis de marcas, publicações e a opção de seguir para receber novas campanhas.",
+        "highlights": [
+          "Abra o perfil da marca para ver sua descrição, seguidores e publicações.",
+          "Grave ou escolha uma reação em vídeo para uma campanha recebida.",
+          "Autorizar destaque na galeria é uma escolha separada do envio da reação."
+        ],
+        "actionLabel": "Descobrir marcas"
+      },
+      "en": {
+        "title": "Discover brands and join their campaigns",
+        "summary": "Discover brings together brand profiles, posts and the option to follow for future campaigns.",
+        "highlights": [
+          "Open a brand profile to see its description, followers and posts.",
+          "Record or choose a video reaction for a received campaign.",
+          "Permission to feature your reaction in the gallery is separate from sending it."
+        ],
+        "actionLabel": "Discover brands"
+      }
+    },
+    "actionRoute": "/(tabs)/discover"
+  },
+  {
+    "id": "private-media-and-featuring-consent",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Mais controle sobre suas reações",
+        "summary": "O acesso às mídias é protegido, e você controla a autorização de destaque das suas reações do Business.",
+        "highlights": [
+          "Sem autorização, a empresa não pode destacar sua reação.",
+          "Retire a autorização em Minhas reações de campanhas para remover o destaque e a exibição na galeria.",
+          "Retirar a autorização não apaga cópias que já tenham sido salvas."
+        ]
+      },
+      "en": {
+        "title": "More control over your reactions",
+        "summary": "Media access is protected, and you control permission to feature your Business reactions.",
+        "highlights": [
+          "A brand cannot feature your reaction without your permission.",
+          "Withdraw permission in My campaign reactions to remove featuring and gallery visibility.",
+          "Withdrawing permission does not delete copies already saved."
+        ]
+      }
+    }
+  },
+  {
+    "id": "foreground-live-updates",
+    "status": "improved",
+    "publishedAt": "2026-11-27T12:00:00.000Z",
+    "content": {
+      "pt-BR": {
+        "title": "Atualizações ao voltar para o app",
+        "summary": "A conexão e os avisos de novas atividades são reconectados ao retornar ao GASP.",
+        "highlights": [
+          "Mensagens e campanhas continuam recebendo atualizações após voltar do segundo plano.",
+          "A conexão ainda depende da disponibilidade da rede."
+        ]
+      },
+      "en": {
+        "title": "Updates when you return to GASP",
+        "summary": "The connection and new-activity listeners reconnect when you return to the app.",
+        "highlights": [
+          "Messages and campaigns keep receiving updates after returning from the background.",
+          "Connectivity still depends on your network."
+        ]
+      }
+    }
+  },
+  {
     id: 'conversation-first-chat',
     status: 'released',
     publishedAt: '2026-08-06T10:00:00.000Z',
-    featured: true,
     actionRoute: '/(tabs)/chat',
     content: {
       'pt-BR': {
