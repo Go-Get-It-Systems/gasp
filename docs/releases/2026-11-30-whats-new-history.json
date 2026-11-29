@@ -79,6 +79,15 @@
     "focusedTests": "11 passed across 3 suites",
     "typecheck": "passed",
     "lint": "changed catalog passed",
-    "catalog": "33 unique bilingual entries; October 6 / September 1; all 26 previous entries unchanged; grouping checked in both locales"
+    "catalog": "34 bilingual entries including a note explaining unread totals and reading position."
+  },
+  "reviewFixes": {
+    "commit": "b182317",
+    "unread": "All unread IDs contribute to the total; reading removes only that item.",
+    "scroll": "Keep the SectionList mounted at its original size behind the detail; hide it from pointer input and accessibility until returning.",
+    "feedback": "Existing feedback behavior is preserved.",
+    "validation": "13 focused tests passed, including persistence/account separation and retaining the mounted list after feedback; typecheck passed; lint has 0 errors and one existing require-import warning.",
+    "simulator": "iPhone 17 Pro, Bi, official API, development server port 8093. Confirmed count decreases from 6 to 5 after reading. User visual validation of scrolled return and restart/account-switch remains pending.",
+    "delivery": "No merge, build or distribution."
   }
 }
