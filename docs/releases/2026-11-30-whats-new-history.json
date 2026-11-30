@@ -1,0 +1,94 @@
+{
+  "purpose": "Restore missing September and October development milestones in the in-app What’s New history.",
+  "baseMain": "b439e4572fc7e4e1271afcfee588a1eb0ac2a63f",
+  "dateMeaning": "Historical development milestones from source commits, not claims of TestFlight distribution on those dates. September describes the initial Studio foundation; October records subsequent API integration.",
+  "delivery": "Requires review, merge, verified main build and authorized distribution.",
+  "entries": [
+    {
+      "id": "october-fullscreen-reaction-preview",
+      "appCommits": [
+        "71b095f",
+        "3229115",
+        "5004572",
+        "7cd9d6d"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-reaction-status",
+      "appCommits": [
+        "15e9fa2",
+        "fdd2d4e",
+        "374a921"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-recording-feedback",
+      "appCommits": [
+        "e2f7a14",
+        "081e2f0",
+        "591303e",
+        "c05f18b",
+        "9d99371"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-send-and-view",
+      "appCommits": [
+        "00b667f",
+        "3180ba3",
+        "2b2988b",
+        "5c47f67",
+        "c7f6ba3"
+      ],
+      "backendCommits": []
+    },
+    {
+      "id": "october-business-campaign-flow",
+      "appCommits": [
+        "2d77ba6",
+        "bf6a2e7",
+        "e86809d"
+      ],
+      "backendCommits": [
+        "067ad34",
+        "5f1671e"
+      ]
+    },
+    {
+      "id": "october-media-safeguards",
+      "appCommits": [],
+      "backendCommits": [
+        "0918428",
+        "174d0f9",
+        "df42ba4"
+      ]
+    },
+    {
+      "id": "september-business-studio-foundation",
+      "appCommits": [
+        "12962ae"
+      ],
+      "backendCommits": []
+    }
+  ],
+  "scope": "Seven bilingual notes. Existing IDs, read state, November notes and layout preserved. Documentation, merge-only commits, telemetry internals and CI changes are not individual announcements.",
+  "validation": {
+    "focusedTests": "11 passed across 3 suites",
+    "typecheck": "passed",
+    "lint": "changed catalog passed",
+    "catalog": "34 bilingual entries including a note explaining unread totals and reading position."
+  },
+  "reviewFixes": {
+    "commit": "b182317",
+    "unread": "All unread IDs contribute to the total; reading removes only that item.",
+    "scroll": "Keep the SectionList mounted at its original size behind the detail; hide it from pointer input and accessibility until returning.",
+    "feedback": "Existing feedback behavior is preserved.",
+    "validation": "13 focused tests passed, including persistence/account separation and retaining the mounted list after feedback; typecheck passed; lint has 0 errors and one existing require-import warning.",
+    "simulator": "iPhone 17 Pro, Bi, official API, development server port 8093. Agent confirmed 6 to 5 unread decrease; user confirmed reading and scroll-position behavior. Persistence/account isolation covered by automated tests; manual restart/account-switch not performed in this round.",
+    "delivery": "No merge, build or distribution.",
+    "userValidation": "User confirmed unread-count behavior and returning to the same list position in the iPhone 17 Pro simulator on 30 November 2026 and authorized merge."
+  }
+}

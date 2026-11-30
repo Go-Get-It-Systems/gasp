@@ -40,7 +40,7 @@ describe('product update helpers', () => {
     ]);
   });
 
-  it('caps unread labels at five and excludes previously read updates', () => {
+  it('counts every unread update and removes only the item that was read', () => {
     const updates = Array.from({ length: 7 }, (_, index) =>
       update(`update-${index}`, 'released', `2026-08-${String(index + 1).padStart(2, '0')}T00:00:00.000Z`),
     );
@@ -51,7 +51,14 @@ describe('product update helpers', () => {
       'update-3',
       'update-2',
       'update-1',
+      'update-0',
     ]);
+
+    const before = getUnreadUpdateIds(updates, state);
+    const after = getUnreadUpdateIds(updates, markProductUpdateRead(state, 'update-5'));
+    expect(before).toHaveLength(7);
+    expect(after).toHaveLength(6);
+    expect(after).toEqual(before.filter((id) => id !== 'update-5'));
   });
 
   it('groups future-facing updates separately and uses Portuguese content when requested', () => {
