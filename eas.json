@@ -20,7 +20,7 @@
       },
       "env": {
         "EXPO_PUBLIC_API_URL": "https://gasp-backend-production.up.railway.app",
-        "EXPO_PUBLIC_SENTRY_DSN": "https://fda93d65c7eda3b4fb62633c4aad2768@o4511504422010880.ingest.us.sentry.io/4511657324183552"
+        "EXPO_PUBLIC_SENTRY_DSN": "https://845e72472db78159fb29df20f7cecc56@o4511897269764096.ingest.us.sentry.io/4512518648823808"
       }
     },
     "preview": {
@@ -36,7 +36,7 @@
       "autoIncrement": true,
       "env": {
         "EXPO_PUBLIC_API_URL": "https://gasp-backend-production.up.railway.app",
-        "EXPO_PUBLIC_SENTRY_DSN": "https://fda93d65c7eda3b4fb62633c4aad2768@o4511504422010880.ingest.us.sentry.io/4511657324183552"
+        "EXPO_PUBLIC_SENTRY_DSN": "https://845e72472db78159fb29df20f7cecc56@o4511897269764096.ingest.us.sentry.io/4512518648823808"
       }
     },
     "beta": {
